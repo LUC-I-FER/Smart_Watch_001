@@ -1,0 +1,30 @@
+{
+    "configurations": [
+        {
+            "name": "PlatformIO",
+            "includePath": [
+                "${workspaceFolder}/.pio/libdeps/esp32dev/**",
+                "${workspaceFolder}/.pio/**",
+                "${workspaceFolder}/**",
+                "~/.platformio/packages/**"
+            ],
+            "browse": {
+                "limitSymbolsToIncludedHeaders": true,
+                "path": [
+                    "${workspaceFolder}/.pio/libdeps/esp32dev/**",
+                    "${workspaceFolder}/.pio/**",
+                    "${workspaceFolder}/**",
+                    "~/.platformio/packages/**"
+                ]
+            },
+            "defines": [
+                "ARDUINO_ESP32_DEV"
+            ],
+            "compilerPath": "~/.platformio/packages/toolchain-xtensa-esp32/bin/xtensa-esp32-elf-gcc",
+            "cStandard": "c11",
+            "cppStandard": "c++11",
+            "intelliSenseMode": "gcc-x64"
+        }
+    ],
+    "version": 4
+}

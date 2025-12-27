@@ -1,0 +1,7 @@
+step 1: setup data_repo
+step 2: setup wifi
+step 3: setup dummy clock
+step 4: date 
+step 5: setup temp
+step 6: setup gyro
+step 7: setup notification
